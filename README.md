@@ -17,7 +17,7 @@ The orbit's existence is proved by rational sign bounds and the intermediate val
 - The counterexample concerns only the first-order state-dependent step at the specified dimensionless step size.
 - A possible narrower interpretation for constant `A` is not contradicted.
 - No novelty, external validation, peer review, or publication readiness is claimed.
-- The small-step contraction bound applies only to the fixed rate function in `proof` and is sufficient, not necessary.
+- The small-step contraction bound applies only to the fixed rate function in `Proof.pdf` and is sufficient, not necessary.
 
 ## Project structure
 - `src/nachweis.py`: unchanged copy of the existing standard-library verification script.
