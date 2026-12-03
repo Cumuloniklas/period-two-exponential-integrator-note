@@ -1,0 +1,7 @@
+$ python3 src/nachweis.py
+target: lambda=1.0, h=2.302585092994, r=0.100000000000
+F(0.55)=0.087082015085009; F(1)=-0.128287840187296
+direct expm action at p=0.55: y1=0.416181105898793, y2=0.583818894101207, terms=25, scalar-map error=1.110e-16, mass error=1.110e-16
+bisection localization only: p+=0.868239039443, p-=0.131760960557, cycle residual=1.110e-16
+
+Exit status: 0.

@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this unrefereed draft, please cite it as an unrefereed technical note."
+title: "A period-two counterexample for a state-dependent exponential integrator"
+authors:
+  - name: "Anonymous"
+version: "0.1"
+# Proposed text license for the manuscript displayed as Anonymous.
+license: "CC-BY-4.0"
+abstract: >-
+  An analytically certified two-state example for a state-dependent exponential
+  integrator. The displayed author name is a pseudonym; the draft has not been
+  externally reviewed and makes no novelty or publication-readiness claim.
+keywords:
+  - numerical analysis
+  - exponential integrators
+  - positivity preservation
+  - graph Laplacian
